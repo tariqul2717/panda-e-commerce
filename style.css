@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* header */
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: auto;
+    padding: 70px;
+}
+
+/* hero  */
+.hero {
+   background-color: #FEEAE9;
+   margin-left: 70px;
+   margin-right: 70px;
+   border: 1px solid #FEEAE9;
+   border-radius: 30px;
+   margin-bottom: 50px;
+}
+
+.hero-card {
+    display: flex;
+    padding: 40px;
+    align-items: center;
+    justify-content: space-between;
+    gap: auto;
+}
+
+.first { 
+  font-size: 56px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #1F1F1F;
+  width: 560px;
+  height: 84px;
+}
+
+.hero-content p{
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    color: #4E4E4E;
+    margin-bottom: 8px;
+    line-height: 26px;
+    width: 456px;
+    height: 97px;
+}
+
+.second {
+    color: #FF136F;
+    font-size: 41px;
+    margin-bottom: 29px;
+    width: 117px;
+    height: 42px;
+}
+
+.btn-1 {
+    color: #FFFFFF;
+    background-color: #FF136F;
+    font-size: 16px;
+    padding: 14px 20px;
+    border: 1px solid #FF136F;
+    border-radius: 8px;
+    gap: 10px;
+    width: 168px;
+    height: 47px;
+    cursor: pointer;
+}
+
+/* card  */
+.c-1 {
+    color: #1F1F1F;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    margin-bottom: 24px;
+}
+
+.watch {
+    background-color: #FF9C35;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 359px;
+    height: 120px;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.bag {
+    background-color: #FF136F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 359px;
+    height: 120px;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.shoe {
+    background-color: #3F07F8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 359px;
+    height: 120px;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.c-2 {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 36px;
+    }
+
+.footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 90px;
+    
+}
+.f-container{
+    background-color: #FFF2F1;
+    width: 1128px;
+    height: 455px;
+    text-align: center;
+    justify-content: center;
+    padding: 146px 246px;
+}
+
+.f-text {
+    margin-bottom: 18px;
+}
+
+.f-text p {
+    color: #707070;
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+input {
+    background-color: #FFFFFF;
+    flex-grow: 1;
+    padding: 15px 25px;
+    border: 1px solid #FFFFFF;
+    border-radius: 5px;
+}
+
+.form-btn{
+    background-color: #FF136F;
+    color: #FFFFFF;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
+}
+
+.form-btn:hover{
+    background-color: #FF9C35;
+}
+
+/* common class */
+.c-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+
+.categories {
+    margin-bottom: 98px;
+}
+
+.card-container {
+    padding: 70px;
+    margin-bottom: 100px;
+}
+
+.new-juta {
+    border: 2px solid black;
+    height: 532px;
+    width: 360px;
+    border-radius: 15px;
+    padding: 24px;
+    text-align: center;
+}
+
+.name {
+    color: #1F1F1F;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.descrip {
+    color: #4E4E4E;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.card-btn {
+    background-color: #000000;
+    color: #FFFFFF;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    gap: 10px;
+    border-radius: 7px;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.image {
+    margin-bottom: 18px;
+}
+
+.image-1{
+    width: 270px;
+    height: 270px;
+    margin-bottom: 18px;
+}
+
+.s-card {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-bottom: 98px;
+}
+
+.b-card {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.new-bag {
+    border: 2px solid black;
+    height: 532px;
+    width: 360px;
+    border-radius: 15px;
+    padding: 24px;
+    text-align: center;
+}
